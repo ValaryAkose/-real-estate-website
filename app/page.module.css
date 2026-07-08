@@ -1,0 +1,525 @@
+
+.mainContainer {
+  width: 100%;
+  min-height: 100vh;
+
+}
+
+.sectionsWrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 80px; 
+}
+
+
+.sectionHeader {
+  margin-bottom: 32px;
+}
+
+.sectionHeader h2 {
+  font-size: 2rem;
+  /* color: var(--foreground); */
+  margin-bottom: 8px;
+}
+
+.sectionHeader p {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.sectionWrapper {
+  width: 100%;
+}
+
+.propertyGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+.propertyCard {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.propertyCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.cardImageContainer {
+  position: relative;
+  width: 100%;
+  height: 240px;
+}
+
+.cardImg {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+}
+
+.priceTag {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  background: rgba(23, 23, 23, 0.9);
+  color: #ffffff;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.cardDetails {
+  padding: 20px;
+}
+
+.cardDetails h3 {
+  font-size: 1.25rem;
+  margin-bottom: 6px;
+  color: #171717; /* Dark text for cards */
+}
+
+.cardLoc {
+  color: #555;
+  font-size: 0.95rem;
+  margin-bottom: 14px;
+}
+
+.cardFeatures {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #eee;
+  padding-top: 12px;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.sectionWrapperDark {
+  width: 100%;
+}
+
+.rentalContainer {
+  width: 100%;
+}
+
+.rentalRow {
+  display: flex;
+  flex-direction: row;
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Responsiveness for Rental Row */
+@media (max-width: 768px) {
+  .rentalRow {
+    flex-direction: column;
+  }
+}
+
+.rentalVisual {
+  flex: 1.2;
+  position: relative;
+  min-height: 300px;
+}
+
+.rentalImg {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+}
+
+.rentalText {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.rentalBadge {
+  background: #e2f0d9;
+  color: #385723;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.rentalText h3 {
+  font-size: 1.6rem;
+  margin-bottom: 8px;
+  color: #171717;
+}
+
+.rentalPrice {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #0070f3;
+  margin-bottom: 16px;
+}
+
+.rentalDesc {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.secondaryButton {
+  background: #171717;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 0.95rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.secondaryButton:hover {
+  opacity: 0.9;
+}
+
+
+.ctaSectionWrapper {
+  background: #f8f9fa;
+  border-radius: 16px;
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.ctaContent {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.ctaContent h2 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+  color: #171717;
+}
+
+.ctaContent p {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.ctaActionButtons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+.primaryActionButton {
+  background: #0070f3;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.outlineActionButton {
+  background: transparent;
+  color: #171717;
+  border: 2px solid #171717;
+  padding: 14px 28px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+
+.mainContainer {
+  min-height: 100vh;
+  background-color: #FAF9F6;
+  color: #1A1A1A;
+  font-family: system-ui, -apple-system, sans-serif;
+  position: relative;
+}
+
+.navigationBar {
+  width: 100%;
+  padding: 1.5rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 50;
+  box-sizing: border-box;
+}
+
+@media (min-width: 768px) {
+  .navigationBar {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+}
+
+.brandLogo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.accentText {
+  color: #0F5257;
+}
+
+.navLinks {
+  display: none;
+  gap: 2rem;
+  font-weight: 500;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+}
+
+@media (min-width: 768px) {
+  .navLinks {
+    display: flex;
+  }
+}
+
+.navLinkItem {
+  color: #00296f;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.navLinkItem:hover {
+  color: #0F5257;
+}
+
+.ctaButton {
+  background-color: #031f3d;
+  color: #FFFFFF;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  letter-spacing: 0.05em;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.ctaButton:hover {
+  background-color: #0F5257;
+}
+
+.heroSection {
+  min-height: 100vh;
+  padding: 8rem 2rem 4rem 2rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+@media (min-width: 1024px) {
+  .heroSection {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    padding-left: 4rem;
+    padding-right: 4rem;
+    gap: 4rem;
+  }
+}
+
+.contentColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+@media (min-width: 1024px) {
+  .contentColumn {
+    grid-column: span 6 / span 6;
+  }
+}
+
+.tagline {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #0F5257;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.mainHeadline {
+  font-size: 2.75rem;
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin: 0 0 1.5rem 0;
+}
+
+@media (min-width: 768px) {
+  .mainHeadline {
+    font-size: 4.25rem;
+  }
+}
+
+.italicSerif {
+  font-family: Georgia, serif;
+  font-style: italic;
+  color: #0F5257;
+}
+
+.subParagraph {
+  font-size: 1.125rem;
+  color: #4A5568;
+  max-width: 28rem;
+  font-weight: 300;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.searchWidget {
+  background-color: #FFFFFF;
+  padding: 1.25rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05);
+  border: 1px solid #EDF2F7;
+  max-width: 36rem;
+}
+
+.searchTabs {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #EDF2F7;
+  padding-bottom: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: #A0AEC0;
+}
+
+.searchTabs span {
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.activeTab {
+  color: #0F5257;
+  border-bottom: 2px solid #0F5257;
+  padding-bottom: 0.5rem;
+}
+
+.searchForm {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .searchForm {
+    flex-direction: row;
+  }
+}
+
+.searchInput {
+  width: 100%;
+  padding: 0.85rem 1.25rem;
+  border-radius: 0.75rem;
+  background-color: #F7FAFC;
+  font-size: 0.875rem;
+  border: 1px solid transparent;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.searchInput:focus {
+  border-color: #0F5257;
+}
+
+.searchButton {
+  background-color: #0F5257;
+  color: #FFFFFF;
+  font-weight: 500;
+  font-size: 0.875rem;
+  padding: 0.85rem 1.75rem;
+  border-radius: 0.75rem;
+  border: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.3s ease;
+}
+
+.searchButton:hover {
+  background-color: #0B3C40;
+}
+
+.visualColumn {
+  position: relative;
+  height: 450px;
+  width: 100%;
+  background-color: #E2E8F0;
+  border-radius: 2rem;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+}
+
+@media (min-width: 1024px) {
+  .visualColumn {
+    grid-column: span 6 / span 6;
+    height: 600px;
+  }
+}
+
+.heroImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.floatingCard {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 1.5rem;
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  padding: 1rem 1.25rem;
+  border-radius: 1.25rem;
+  width: calc(100% - 3rem);
+  max-width: 16rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+}
+
+.cardTag {
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #0F5257;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.cardTitle {
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin: 0.25rem 0 0 0;
+  color: #1A1A1A;
+}
